@@ -22,10 +22,11 @@ Stuff I do at work:
 
 Stuff I like doing outside of work:
 - Lots of stuff for [Open Fortress](https://openfortress.fun/) (incl [Get Psyched Games](https://getpsyched.games))
+  - Ridiculous amount of C++ (Source Engine & some Qt) and some Reverse Engineering in Ghidra for [Open Fortress](https://openfortress.fun/)
   - [beans-rs](https://github.com/ktwrd/beans-rs) (Sourcemod installer for use with the Kachemak versioning system)
   - A complete suite of tools for publishing and managing Steam builds, specifically for Source Engine-based games. This may be open sourced in the near future!!!
-    - Currently uses a mixture of Node.JS, Deno, and C#.
-  - C# Library for interacting with Steam's Partner Web API. Completely documented and strongly typed!
+    - Currently uses a mixture of Node.JS, and C#.
+  - C# Library for interacting with Steam's Partner Web API. Completely documented and strongly typed! (could also be open source at one point!)
   - Development of ticketing system for usage with partners for directly notifying or reporting to game developers of any high-priority issues. (cheat software reporting, vulnerability disclosure, etc...)
   - System Administration for all of our infrastructure, including real-time monitoring with ZABBIX and Telegraf+InfluxDB+Grafana.
 - [Kasta](https://github.com/ktwrd/Kasta) - An Open-Source Media Sharing Platform. Development is 100% fueled by frustration with other media sharing platforms.
